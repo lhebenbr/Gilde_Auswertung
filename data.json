@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6ae6c218cf83f92a6f6de111",
+    "id": "6b0eda0ad3dd1552675fa6f7",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/vJt5D3k7BdeJBgMWafITqRuwN9wWAzb5nGL5r65WpXo/6ae6c218cf83f92a6f6de111.json",
-    "markdown_endpoint": "https://serpapi.com/searches/vJt5D3k7BdeJBgMWafITqRuwN9wWAzb5nGL5r65WpXo/6ae6c218cf83f92a6f6de111.md",
-    "created_at": "2026-11-01 04:37:44 UTC",
-    "processed_at": "2026-11-01 04:37:44 UTC",
+    "json_endpoint": "https://serpapi.com/searches/vThWsQS0wbfMWwjzTMoP0RVHYQiTqEo8k6_9TSkU8a4/6b0eda0ad3dd1552675fa6f7.json",
+    "markdown_endpoint": "https://serpapi.com/searches/vThWsQS0wbfMWwjzTMoP0RVHYQiTqEo8k6_9TSkU8a4/6b0eda0ad3dd1552675fa6f7.md",
+    "created_at": "2026-12-01 14:30:34 UTC",
+    "processed_at": "2026-12-01 14:30:34 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=NSDlr5IAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/vJt5D3k7BdeJBgMWafITqRuwN9wWAzb5nGL5r65WpXo/6ae6c218cf83f92a6f6de111.html",
-    "total_time_taken": 1.73
+    "raw_html_file": "https://serpapi.com/searches/vThWsQS0wbfMWwjzTMoP0RVHYQiTqEo8k6_9TSkU8a4/6b0eda0ad3dd1552675fa6f7.html",
+    "total_time_taken": 0.95
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -57,7 +57,7 @@
       "authors": "J Wang, P Youkharibache, A Marchler-Bauer, C Lanczycki, D Zhang, S Lu, ...",
       "publication": "Frontiers in Molecular Biosciences, 102, 2022",
       "cited_by": {
-        "value": 81,
+        "value": 82,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13817718267411955586",
         "serpapi_link": "https://serpapi.com/search.json?cites=13817718267411955586&engine=google_scholar&hl=en",
         "cites_id": "13817718267411955586"
@@ -71,7 +71,7 @@
       "authors": "QV Nguyen, LC Chong, YY Hor, LC Lew, IA Rather, SB Choi",
       "publication": "Nutrients 14 (2), 274, 2022",
       "cited_by": {
-        "value": 69,
+        "value": 70,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8815560441197577336",
         "serpapi_link": "https://serpapi.com/search.json?cites=8815560441197577336&engine=google_scholar&hl=en",
         "cites_id": "8815560441197577336"
@@ -85,10 +85,10 @@
       "authors": "TGC Collaborative",
       "publication": "Frontiers in Psychiatry 12, 651, 2021",
       "cited_by": {
-        "value": 65,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16442833274616588016,12362774368887476991",
-        "serpapi_link": "https://serpapi.com/search.json?cites=16442833274616588016%2C12362774368887476991&engine=google_scholar&hl=en",
-        "cites_id": "16442833274616588016,12362774368887476991"
+        "value": 66,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12362774368887476991,16442833274616588016",
+        "serpapi_link": "https://serpapi.com/search.json?cites=12362774368887476991%2C16442833274616588016&engine=google_scholar&hl=en",
+        "cites_id": "12362774368887476991,16442833274616588016"
       },
       "year": "2021"
     },
@@ -141,7 +141,7 @@
       "authors": "J Charon, I Olendraite, M Forgia, LC Chong, LS Hillary, S Roux, ...",
       "publication": "Frontiers in Virology 4, 1371958, 2024",
       "cited_by": {
-        "value": 27,
+        "value": 28,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11118823642951812951",
         "serpapi_link": "https://serpapi.com/search.json?cites=11118823642951812951&engine=google_scholar&hl=en",
         "cites_id": "11118823642951812951"
@@ -161,6 +161,20 @@
         "cites_id": "2417741709540411441"
       },
       "year": "2019"
+    },
+    {
+      "title": "Viroid-like RNA-dependent RNA polymerase-encoding ambiviruses are abundant in complex fungi",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:UebtZRa9Y70C",
+      "citation_id": "NSDlr5IAAAAJ:UebtZRa9Y70C",
+      "authors": "LC Chong, C Lauber",
+      "publication": "Frontiers in Microbiology 14, 1144003, 2023",
+      "cited_by": {
+        "value": 16,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4132961262210105126",
+        "serpapi_link": "https://serpapi.com/search.json?cites=4132961262210105126&engine=google_scholar&hl=en",
+        "cites_id": "4132961262210105126"
+      },
+      "year": "2023"
     },
     {
       "title": "Genomic analysis and biological characterization of a novel Schitoviridae phage infecting Vibrio alginolyticus",
@@ -189,20 +203,6 @@
         "cites_id": "3183643394494771920"
       },
       "year": "2019"
-    },
-    {
-      "title": "Viroid-like RNA-dependent RNA polymerase-encoding ambiviruses are abundant in complex fungi",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:UebtZRa9Y70C",
-      "citation_id": "NSDlr5IAAAAJ:UebtZRa9Y70C",
-      "authors": "LC Chong, C Lauber",
-      "publication": "Frontiers in Microbiology 14, 1144003, 2023",
-      "cited_by": {
-        "value": 15,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4132961262210105126",
-        "serpapi_link": "https://serpapi.com/search.json?cites=4132961262210105126&engine=google_scholar&hl=en",
-        "cites_id": "4132961262210105126"
-      },
-      "year": "2023"
     },
     {
       "title": "The third international hackathon for applying insights into large-scale genomic composition to use cases in a wide range of organisms",
@@ -261,27 +261,13 @@
       "year": "2023"
     },
     {
-      "title": "UNIQmin, an alignment-free tool to study viral sequence diversity across taxonomic lineages: a case study of monkeypox virus",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:WF5omc3nYNoC",
-      "citation_id": "NSDlr5IAAAAJ:WF5omc3nYNoC",
-      "authors": "LC Chong, AM Khan",
-      "publication": "bioRxiv, 2022.08. 09.503271, 2022",
-      "cited_by": {
-        "value": 3,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6751412276112459459",
-        "serpapi_link": "https://serpapi.com/search.json?cites=6751412276112459459&engine=google_scholar&hl=en",
-        "cites_id": "6751412276112459459"
-      },
-      "year": "2022"
-    },
-    {
       "title": "Characterization of the host specificity of the SH3 cell wall binding domain of the staphylococcal phage 88 endolysin",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:8k81kl-MbHgC",
       "citation_id": "NSDlr5IAAAAJ:8k81kl-MbHgC",
       "authors": "HY Tham, LC Chong, M Krishnan, AM Khan, SB Choi, T Tamura, K Yusoff, ...",
       "publication": "Archives of Microbiology 207 (2), 47, 2025",
       "cited_by": {
-        "value": 2,
+        "value": 3,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15942866109286535442",
         "serpapi_link": "https://serpapi.com/search.json?cites=15942866109286535442&engine=google_scholar&hl=en",
         "cites_id": "15942866109286535442"
@@ -294,12 +280,26 @@
       "citation_id": "NSDlr5IAAAAJ:3fE2CSJIrl8C",
       "authors": "A Lucaci, H Shaikh, LC Chong, R Tahzima, M Forgia, KB Mansour, ...",
       "cited_by": {
-        "value": 2,
+        "value": 3,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10626908719131361157",
         "serpapi_link": "https://serpapi.com/search.json?cites=10626908719131361157&engine=google_scholar&hl=en",
         "cites_id": "10626908719131361157"
       },
       "year": "2025"
+    },
+    {
+      "title": "UNIQmin, an alignment-free tool to study viral sequence diversity across taxonomic lineages: a case study of monkeypox virus",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:WF5omc3nYNoC",
+      "citation_id": "NSDlr5IAAAAJ:WF5omc3nYNoC",
+      "authors": "LC Chong, AM Khan",
+      "publication": "bioRxiv, 2022.08. 09.503271, 2022",
+      "cited_by": {
+        "value": 3,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6751412276112459459",
+        "serpapi_link": "https://serpapi.com/search.json?cites=6751412276112459459&engine=google_scholar&hl=en",
+        "cites_id": "6751412276112459459"
+      },
+      "year": "2022"
     },
     {
       "title": "Negligible peptidome diversity of SARS-CoV-2 and its higher taxonomic ranks",
@@ -334,8 +334,8 @@
     "table": [
       {
         "citations": {
-          "all": 463,
-          "since_2021": 444
+          "all": 470,
+          "since_2021": 451
         }
       },
       {
@@ -366,23 +366,23 @@
       },
       {
         "year": 2022,
-        "citations": 88
+        "citations": 87
       },
       {
         "year": 2023,
-        "citations": 87
+        "citations": 89
       },
       {
         "year": 2024,
-        "citations": 87
+        "citations": 86
       },
       {
         "year": 2025,
-        "citations": 74
+        "citations": 75
       },
       {
         "year": 2026,
-        "citations": 71
+        "citations": 77
       }
     ]
   },
@@ -397,7 +397,7 @@
       "link": "https://scholar.google.com/citations?user=gHTr6DoAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=gHTr6DoAAAAJ&engine=google_scholar_author&hl=en",
       "author_id": "gHTr6DoAAAAJ",
-      "affiliations": "University of Doha for Science and Technology, Qatar",
+      "affiliations": "Professor and Associate Dean, University of Doha for Science and Technology, Qatar",
       "email": "Verified email at udst.edu.qa",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=gHTr6DoAAAAJ&citpid=6"
     },
