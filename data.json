@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0eda0ad3dd1552675fa6f7",
+    "id": "6b373ae8e593259050fc288a",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/vThWsQS0wbfMWwjzTMoP0RVHYQiTqEo8k6_9TSkU8a4/6b0eda0ad3dd1552675fa6f7.json",
-    "markdown_endpoint": "https://serpapi.com/searches/vThWsQS0wbfMWwjzTMoP0RVHYQiTqEo8k6_9TSkU8a4/6b0eda0ad3dd1552675fa6f7.md",
-    "created_at": "2026-12-01 14:30:34 UTC",
-    "processed_at": "2026-12-01 14:30:34 UTC",
+    "json_endpoint": "https://serpapi.com/searches/IgC1yY6kRn9fg2y65ssHFHRBxWLf6tDBsxgmN0Wj6hw/6b373ae8e593259050fc288a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/IgC1yY6kRn9fg2y65ssHFHRBxWLf6tDBsxgmN0Wj6hw/6b373ae8e593259050fc288a.md",
+    "created_at": "2027-01-01 05:34:32 UTC",
+    "processed_at": "2027-01-01 05:34:32 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=NSDlr5IAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/vThWsQS0wbfMWwjzTMoP0RVHYQiTqEo8k6_9TSkU8a4/6b0eda0ad3dd1552675fa6f7.html",
-    "total_time_taken": 0.95
+    "raw_html_file": "https://serpapi.com/searches/IgC1yY6kRn9fg2y65ssHFHRBxWLf6tDBsxgmN0Wj6hw/6b373ae8e593259050fc288a.html",
+    "total_time_taken": 0.63
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -18,7 +18,7 @@
   "author": {
     "name": "Li Chuin Chong",
     "affiliations": "Ph.D. (Biomedical Data Science) candidate of Hannover Medical School; TWINCORE GmbH",
-    "email": "Verified email at stud.mhhannover.de",
+    "email": "Verified email at stud.mh-hannover.de",
     "website": "https://chonglc.github.io/",
     "interests": [
       {
@@ -57,7 +57,7 @@
       "authors": "J Wang, P Youkharibache, A Marchler-Bauer, C Lanczycki, D Zhang, S Lu, ...",
       "publication": "Frontiers in Molecular Biosciences, 102, 2022",
       "cited_by": {
-        "value": 82,
+        "value": 83,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13817718267411955586",
         "serpapi_link": "https://serpapi.com/search.json?cites=13817718267411955586&engine=google_scholar&hl=en",
         "cites_id": "13817718267411955586"
@@ -113,7 +113,7 @@
       "authors": "LC Chong, G Gandhi, JM Lee, WWY Yeo, SB Choi",
       "publication": "International Journal of Molecular Sciences 22 (16), 8962, 2021",
       "cited_by": {
-        "value": 32,
+        "value": 34,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=990848454741956234",
         "serpapi_link": "https://serpapi.com/search.json?cites=990848454741956234&engine=google_scholar&hl=en",
         "cites_id": "990848454741956234"
@@ -155,7 +155,7 @@
       "authors": "LC Chong, AM Khan",
       "publication": "BMC genomics 20, 1-18, 2019",
       "cited_by": {
-        "value": 26,
+        "value": 27,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2417741709540411441",
         "serpapi_link": "https://serpapi.com/search.json?cites=2417741709540411441&engine=google_scholar&hl=en",
         "cites_id": "2417741709540411441"
@@ -211,7 +211,7 @@
       "authors": "K Walker, D Kalra, R Lowdon, G Chen, D Molik, DC Soto, F Dabbaghie, ...",
       "publication": "F1000Research 11, 2022",
       "cited_by": {
-        "value": 9,
+        "value": 10,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8485022987065575994",
         "serpapi_link": "https://serpapi.com/search.json?cites=8485022987065575994&engine=google_scholar&hl=en",
         "cites_id": "8485022987065575994"
@@ -316,38 +316,38 @@
       "year": "2022"
     },
     {
-      "title": "Addressing Background Genomic and Environmental Effects on Health through Accelerated Computing and Machine Learning: Results from the 2025 Hackathon at Carnegie Mellon University",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:kNdYIx-mwKoC",
-      "citation_id": "NSDlr5IAAAAJ:kNdYIx-mwKoC",
-      "authors": "S Sabata, J Kubica, R Gupta, L Ericson, H Atanda, G Subramaniam, ...",
-      "publication": "OSF, 2025",
+      "title": "Data-Driven Virus Discovery with Virushunter and Virusgatherer",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NSDlr5IAAAAJ&citation_for_view=NSDlr5IAAAAJ:KlAtU1dfN6UC",
+      "citation_id": "NSDlr5IAAAAJ:KlAtU1dfN6UC",
+      "authors": "L Chuprikova, LC Chong, S Ruff, S Seitz, C Lauber",
+      "publication": "NAR Genomics and Bioinformatics 8 (4), lqag120, 2026",
       "cited_by": {
         "value": 1,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3750224047424694656",
-        "serpapi_link": "https://serpapi.com/search.json?cites=3750224047424694656&engine=google_scholar&hl=en",
-        "cites_id": "3750224047424694656"
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2673434453733612723",
+        "serpapi_link": "https://serpapi.com/search.json?cites=2673434453733612723&engine=google_scholar&hl=en",
+        "cites_id": "2673434453733612723"
       },
-      "year": "2025"
+      "year": "2026"
     }
   ],
   "cited_by": {
     "table": [
       {
         "citations": {
-          "all": 470,
-          "since_2021": 451
+          "all": 476,
+          "since_2022": 456
         }
       },
       {
         "h_index": {
           "all": 11,
-          "since_2021": 11
+          "since_2022": 11
         }
       },
       {
         "i10_index": {
-          "all": 11,
-          "since_2021": 11
+          "all": 12,
+          "since_2022": 12
         }
       }
     ],
@@ -358,7 +358,7 @@
       },
       {
         "year": 2020,
-        "citations": 14
+        "citations": 15
       },
       {
         "year": 2021,
@@ -370,7 +370,7 @@
       },
       {
         "year": 2023,
-        "citations": 89
+        "citations": 88
       },
       {
         "year": 2024,
@@ -378,17 +378,17 @@
       },
       {
         "year": 2025,
-        "citations": 75
+        "citations": 73
       },
       {
         "year": 2026,
-        "citations": 77
+        "citations": 84
       }
     ]
   },
   "public_access": {
     "link": "https://scholar.google.com/citations?view_op=list_mandates&hl=en&user=NSDlr5IAAAAJ",
-    "available": 12,
+    "available": 11,
     "not_available": 1
   },
   "co_authors": [
